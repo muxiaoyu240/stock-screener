@@ -1,0 +1,9 @@
+{
+  "mode": "local",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "api_key": "",
+  "temperature": 0.3,
+  "timeout": 90,
+  "_comment": "复制本文件为 cache/llm_config.json 后填写 api_key；mode 可选 local(不走模型)/preset(预设)/custom(自定义 OpenAI 兼容接口)。cache/ 已被 .gitignore 忽略，密钥不会上传。"
+}

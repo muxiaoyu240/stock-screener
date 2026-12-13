@@ -1,0 +1,29 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- 运行产物（体积大、天天变，不进版本库）----
+cache/
+history/
+out/
+
+# 本地 LLM 配置（含 api_key，绝不上传）；仅保留 config.example.json 样例
+cache/llm_config.json
+
+# 模型权重与训练元信息（仓库不带权重，需自行训练生成）
+out/model/
+
+# 日志 / 临时 / 打包产物
+*.log
+*.tmp
+*.bak
+*.zip
+
+# 本地个人数据（自选名单、历史存档、收件箱等）
+自选/
+_收件箱/
+
+# 训练前的模型本地备份
+archive/
