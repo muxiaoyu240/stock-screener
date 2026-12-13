@@ -1,6 +1,8 @@
 # 智能选股（Stock Screener）
 
-**仓库地址**：<https://gitee.com/muxiaoyu240/stock-screener>
+**仓库镜像**（内容一致，二选一访问）：
+- Gitee：<https://gitee.com/muxiaoyu240/stock-screener>
+- GitHub：<https://github.com/muxiaoyu240/stock-screener>
 
 > 一个本地运行的 A 股**条件筛选与复盘工具**：基于公开行情与财务数据，按你勾选的多维度条件从全市场截面中筛出候选，配合本地日 K 线、资金流、风险排查与可选的大模型个股分析做复核。
 
